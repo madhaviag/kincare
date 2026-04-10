@@ -1,0 +1,52 @@
+{
+  "patient": {
+    "name": "Mum",
+    "timezone": "Australia/Melbourne"
+  },
+  "medications": [
+    {
+      "id": "med_001",
+      "name": "Metformin",
+      "dose": "500mg",
+      "form": "tablet",
+      "quantity": 1,
+      "instructions": "take with food, morning and night",
+      "last_filled": "2026-03-15",
+      "days_supply": 30,
+      "controlled": false
+    },
+    {
+      "id": "med_002",
+      "name": "Amlodipine",
+      "dose": "5mg",
+      "form": "tablet",
+      "quantity": 1,
+      "instructions": "take in the morning",
+      "last_filled": "2026-03-01",
+      "days_supply": 30,
+      "controlled": false
+    },
+    {
+      "id": "med_003",
+      "name": "Vitamin D3",
+      "dose": "1000IU",
+      "form": "capsule",
+      "quantity": 1,
+      "instructions": "take with breakfast",
+      "last_filled": "2026-02-01",
+      "days_supply": 90,
+      "controlled": false
+    },
+    {
+      "id": "med_004",
+      "name": "Atorvastatin",
+      "dose": "10mg",
+      "form": "tablet",
+      "quantity": 1,
+      "instructions": "take at night after dinner",
+      "last_filled": "2026-03-10",
+      "days_supply": 30,
+      "controlled": false
+    }
+  ]
+}
